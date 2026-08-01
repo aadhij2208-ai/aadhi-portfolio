@@ -5,10 +5,10 @@ import { audioSynth } from '../utils/audioSynth';
 
 export default function About() {
   const milestones = [
-    { year: '2022', title: 'Admitted to B.E Computer Science Engineering', desc: 'Initiated computer engineering degree with top honors.' },
-    { year: '2023', title: 'Mastered C, C++ & Data Structures', desc: 'Built algorithmic foundation & memory optimization techniques.' },
-    { year: '2024', title: 'Advanced Full Stack Web Architecture', desc: 'Developed modern React, FastAPI, Node, and Python API applications.' },
-    { year: '2025 - Present', title: 'Building Futuristic Cyber Applications', desc: 'Focusing on 3D WebGL, AI integration, and scalable software systems.' }
+    { year: '2025', title: 'Admitted to B.E Computer Science Engineering', desc: 'Began my journey at Mailam Engineering College, Villupuram !' },
+    { year: '2025(nov-dec)', title: 'Exploring Technical Communities', desc: 'Mastered C, C++ , Web Development and Participated in technical events, workshops, and college competitions..' },
+    { year: '2026', title: 'Built tnVoting – Project Innovation', desc: 'Built tnVoting with my team and secured 2nd Prize in the College Project Contest.' },
+    { year: 'Present', title: 'Continuous Learning & Self Growth', desc: 'Participated in more technical events to enhance practical development skills and Learning' }
   ];
 
   return (
